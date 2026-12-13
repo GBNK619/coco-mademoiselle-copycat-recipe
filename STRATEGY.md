@@ -14,3 +14,5 @@ Build the entry around the fragrance's publicly described note families — a br
 ## Safety
 
 The entry closes with practical guardrails: patch-test before regular use, avoid broken skin, and keep the spray away from eyes. It also specifies a dark glass bottle and cool, dark storage, which protects both the oils and the finished blend from light and heat.
+
+Validation: ran main.ts twice locally, byte-identical entry.txt within the character gate.
